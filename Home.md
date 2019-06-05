@@ -36,4 +36,7 @@
 
 
 #  ATPos
+## [**Sprints**](https://github.com/ISIS2503/ISIS2503-201910-S3-MiFavorito/wiki/Sprints)
+
+## [**Actas**](https://github.com/ISIS2503/ISIS2503-201910-S3-MiFavorito/wiki/Actas)
 
